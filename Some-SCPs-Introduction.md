@@ -29,8 +29,8 @@ Chinese SCP website:[Chinese SCP website](http://scp-wiki-cn.wikidot.com/)
 
 I just list some SCPs that have the image.
 * <a href="#scp173"> SCP-173 </a>
-* <a href="#scp294"> SCP-682 </a>
-* <a href="#scp682"> SCP-294 </a>
+* <a href="#scp294"> SCP-294 </a>
+* <a href="#scp682"> SCP-682 </a>
 
 <a id="scp173" />
 
