@@ -42,7 +42,7 @@ This is the idea that backward compatibility is important and can be maintained 
 ### Future web standards foresight
 
 Ember has been an early adopter and pioneer of many standards around JavaScript and the web including promises, web components and ES6 syntax. Yehuda Katz, one of Ember's cofounders, is a member on TC39, which is the committee responsible for future versions of the JavaScript language.
-Like Ruby on Rails, Ember follows Convention over Configuration (CoC), and the Don't Repeat Yourself (DRY) principle. It has been described as a highly opinionated framework built to be very flexible.
+Like Ruby on Rails, Ember follows _Convention over Configuration_ (CoC), and the _Don't Repeat Yourself_ (DRY) principle. It has been described as a highly opinionated framework built to be very flexible.
   
   
 <a id="cc" />
@@ -62,7 +62,7 @@ Regardless of how the URL becomes set, the Ember router then maps the current UR
 * It can render a template.
 * It can load a model that is then available to the template.
 * It can redirect to a new route, such as if the user isn't allowed to visit that part of the app.
-* It can handle actions that involve changing a model or transitioning to a new route.(前面加点)
+* It can handle actions that involve changing a model or transitioning to a new route.
 
 ### Services
 
